@@ -1,0 +1,6 @@
+id: today-day-date
+name: Today
+summary: A classic desk calendar
+desc: A clean date-only display with a large day number and customizable text colors.
+author: Dendrdd
+refresh_interval_seconds: 300
