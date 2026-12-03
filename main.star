@@ -109,6 +109,7 @@ def main(config):
             color = "#000000",
             child = render.Column(
                 children = items,
+                expanded = True,
                 main_align = "center",
                 cross_align = "center",
             ),
