@@ -15,11 +15,19 @@ A classic desk-calendar display for Niblet. The day number is the focal point, w
 
 ## Build locally
 
-Install the official Niblet CLI, then:
+In Ubuntu/WSL, install the official Niblet CLI and clone this project:
 
 ```sh
+curl -fsSL https://cdn.heyniblet.com/install.sh | sh
+git clone https://github.com/Dendrdd/12-3-2026-niblet.git
+cd 12-3-2026-niblet
 niblet apps validate .
 niblet serve .
+```
+
+Open `http://localhost:8080` to inspect the live preview. In a second terminal, save a preview image:
+
+```sh
 niblet apps preview . -o preview.webp
 ```
 
