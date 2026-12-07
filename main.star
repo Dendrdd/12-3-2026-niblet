@@ -1,4 +1,3 @@
-load("encoding/json.star", "json")
 load("render.star", "render")
 load("schema.star", "schema")
 load("time.star", "time")
@@ -63,15 +62,9 @@ def get_schema():
 
 
 def main(config):
-    raw_location = config.get("location")
-    location = None
-    if type(raw_location) == "string":
-        location = json.decode(raw_location, default = None)
-    elif type(raw_location) == "dict":
-        location = raw_location
-
+    location = config.get("location")
     timezone = "America/Chicago"
-    if type(location) == "dict":
+    if location:
         timezone = location.get("timezone") or timezone
 
     today = time.now().in_location(timezone)
